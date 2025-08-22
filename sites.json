@@ -1,0 +1,204 @@
+{
+  "GitHub": {
+    "url": "https://github.com/{}",
+    "not_found": [
+      "Not Found"
+    ],
+    "redirects": [],
+    "min_length": 500
+  },
+  "Twitter": {
+    "url": "https://x.com/{}",
+    "not_found": [
+      "This account doesn’t exist",
+      "User not found",
+      "page doesn’t exist"
+    ],
+    "redirects": [
+      "login",
+      "signup"
+    ],
+    "min_length": 2000
+  },
+  "Instagram": {
+    "url": "https://instagram.com/{}",
+    "not_found": [
+      "Sorry, this page isn't available"
+    ],
+    "redirects": [
+      "accounts/login"
+    ],
+    "min_length": 2000
+  },
+  "TikTok": {
+    "url": "https://www.tiktok.com/@{}",
+    "not_found": [
+      "Couldn't find this account"
+    ],
+    "redirects": [],
+    "min_length": 1500
+  },
+  "Reddit": {
+    "url": "https://www.reddit.com/user/{}",
+    "not_found": [
+      "page not found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "YouTube": {
+    "url": "https://www.youtube.com/@{}",
+    "not_found": [
+      "This page isn't available",
+      "404 Not Found"
+    ],
+    "redirects": [],
+    "min_length": 2000
+  },
+  "Facebook": {
+    "url": "https://www.facebook.com/{}",
+    "not_found": [
+      "This content isn't available",
+      "not found"
+    ],
+    "redirects": [
+      "login"
+    ],
+    "min_length": 2000
+  },
+  "LinkedIn": {
+    "url": "https://www.linkedin.com/in/{}",
+    "not_found": [
+      "Profile Not Found",
+      "Page not found"
+    ],
+    "redirects": [
+      "authwall"
+    ],
+    "min_length": 1500
+  },
+  "Pinterest": {
+    "url": "https://pinterest.com/{}",
+    "not_found": [
+      "Page not found"
+    ],
+    "redirects": [
+      "login"
+    ],
+    "min_length": 1500
+  },
+  "Twitch": {
+    "url": "https://www.twitch.tv/{}",
+    "not_found": [
+      "Sorry. Unless you’ve got a time machine"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "SoundCloud": {
+    "url": "https://soundcloud.com/{}",
+    "not_found": [
+      "We can't find that user"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Steam": {
+    "url": "https://steamcommunity.com/id/{}",
+    "not_found": [
+      "The specified profile could not be found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "VK": {
+    "url": "https://vk.com/{}",
+    "not_found": [
+      "deactivated",
+      "Profile not found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Kaggle": {
+    "url": "https://www.kaggle.com/{}",
+    "not_found": [
+      "User not found",
+      "404"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Dev.to": {
+    "url": "https://dev.to/{}",
+    "not_found": [
+      "Not Found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Medium": {
+    "url": "https://medium.com/@{}",
+    "not_found": [
+      "404"
+    ],
+    "redirects": [],
+    "min_length": 1500
+  },
+  "ProductHunt": {
+    "url": "https://www.producthunt.com/@{}",
+    "not_found": [
+      "Page not found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Flickr": {
+    "url": "https://www.flickr.com/people/{}",
+    "not_found": [
+      "Not Found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Dribbble": {
+    "url": "https://dribbble.com/{}",
+    "not_found": [
+      "Whoops, that page is gone"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Behance": {
+    "url": "https://www.behance.net/{}",
+    "not_found": [
+      "Sorry, we couldn't find that page"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "GitLab": {
+    "url": "https://gitlab.com/{}",
+    "not_found": [
+      "The page could not be found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Codepen": {
+    "url": "https://codepen.io/{}",
+    "not_found": [
+      "Page Not Found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  },
+  "Replit": {
+    "url": "https://replit.com/@{}",
+    "not_found": [
+      "Not Found"
+    ],
+    "redirects": [],
+    "min_length": 1000
+  }
+}
